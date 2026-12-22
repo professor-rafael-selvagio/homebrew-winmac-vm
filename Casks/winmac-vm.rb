@@ -1,6 +1,6 @@
 cask "winmac-vm" do
-  version "1.1.3"
-  sha256 "06590b45cb17fcc400d2cb588b538d944b51e7e54c2e1c5083cc84ff7d432c47"
+  version "1.2.0"
+  sha256 "70e041b7693deaef63e87e61dfcb78dcfc6ae3a6c68ae5ce8b1ea76b7412e466"
 
   url "https://github.com/professor-rafael-selvagio/winmac-vm/releases/download/v#{version}/WinMacVM-#{version}-arm64.dmg"
   name "WinMac VM"
