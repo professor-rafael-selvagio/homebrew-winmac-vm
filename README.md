@@ -7,7 +7,7 @@
 ## Instalação em 1 comando (sem aviso do Gatekeeper + instala QEMU automaticamente)
 
 ```bash
-brew install --cask professor-rafael-selvagio/winmac-vm/winmac-vm
+brew install --cask --force professor-rafael-selvagio/winmac-vm/winmac-vm
 ```
 
 ## Atualizar para versões futuras
