@@ -13,6 +13,12 @@ cask "winmac-vm" do
 
   app "WindowsForMac.app"
 
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-cr", "#{appdir}/WindowsForMac.app"],
+                   sudo: false
+  end
+
   zap trash: [
     "~/Library/Application Support/WindowsForMac",
   ]
